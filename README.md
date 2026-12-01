@@ -1,8 +1,10 @@
 # Pixelsoul
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Rust-2024-orange?logo=rust](https://img.shields.io/badge/Rust-2024-orange?logo=rust)" />   \<img src="[https://img.shields.io/badge/Version-0.1.0-blue](https://img.shields.io/badge/Version-0.1.0-blue)" />   \<img src="[https://img.shields.io/badge/Status-In%20Development-yellow](https://img.shields.io/badge/Status-In%20Development-yellow)" /> \</p>
+**An interactive terminal companion built with Rust.**
 
-\<p align="center">   An interactive terminal companion built with Rust. \</p>
+![Rust](https://img.shields.io/badge/Rust-2024-orange?logo=rust)
+![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 ---
 
@@ -26,13 +28,13 @@ The long-term goal is to evolve Pixelsoul into an AI-powered companion.
 
 ## Commands
 
-| Command | Description             |
-| ------- | ----------------------- |
-| `calm`  | Switch to calm mood     |
-| `talk`  | Switch to talking mood  |
-| `alarm` | Switch to alarm mood    |
+| Command | Description |
+|---|---|
+| `calm` | Switch to calm mood |
+| `talk` | Switch to talking mood |
+| `alarm` | Switch to alarm mood |
 | `think` | Switch to thinking mood |
-| `q`     | Exit Pixelsoul          |
+| `q` | Exit Pixelsoul |
 
 ## Getting Started
 
@@ -42,8 +44,6 @@ The long-term goal is to evolve Pixelsoul into an AI-powered companion.
 - Cargo
 
 ### Installation
-
-Clone the repository:
 
 ```bash
 git clone https://github.com/po7774/Pixelsoul.git
@@ -86,6 +86,4 @@ More features and improvements are planned.
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building an interface between humans and machines.\</i>
-\</p>
+*Building an interface between humans and machines.*
