@@ -1,0 +1,8 @@
+[package]
+name = "Pixelsoul"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# No dependencies for now: everything runs on the standard library.
+# Planned: ratatui + crossterm (UI), ureq + serde_json (AI API requests).
