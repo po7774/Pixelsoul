@@ -5,7 +5,7 @@
 .idea/
 .vscode/
 
-# Environment and secrets
+# Secrets
 .env
 .env.*
 !.env.example

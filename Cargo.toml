@@ -1,8 +1,9 @@
 [package]
-name = "Pixelsoul"
-version = "0.1.0"
+name = "pixelsoul"
+version = "0.2.0"
 edition = "2024"
+description = "An animated ASCII-art AI companion for your terminal"
+repository = "https://github.com/po7774/Pixelsoul"
 
 [dependencies]
-# No dependencies for now: everything runs on the standard library.
-# Planned: ratatui + crossterm (UI), ureq + serde_json (AI API requests).
+ratatui = "0.29"
