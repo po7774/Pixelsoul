@@ -3,7 +3,7 @@
 **An interactive terminal companion built with Rust.**
 
 ![Rust](https://img.shields.io/badge/Rust-2024-orange?logo=rust)
-![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+![Version](https://img.shields.io/badge/Version-0.2.0-blue)
 ![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 ---
@@ -20,11 +20,11 @@ The long-term goal is to evolve Pixelsoul into an AI-powered companion.
 
 - Animated ASCII face
 - Multiple mood states
+- Ratatui terminal interface
 - Dynamic terminal rendering
 - Real-time command input
 - Multithreaded input handling
-- ANSI escape sequences
-- No external dependencies
+- Interactive terminal experience
 
 ## Commands
 
@@ -65,16 +65,16 @@ cargo run
 - [x] Command interface
 - [x] Multithreaded input handling
 
-### v0.2.0 — Personality
+### v0.2.0 — Terminal Interface
 
-- [ ] Expanded expressions and animations
-- [ ] Improved mood system
-- [ ] Character reactions
-- [ ] Configuration system
+- [x] Ratatui integration
+- [x] Improved terminal rendering
+- [x] Code structure improvements
 
 ### v0.3.0 — AI Integration
 
 - [ ] LLM API integration
+- [ ] Ollama integration
 - [ ] Natural language interaction
 - [ ] Basic conversation context
 
